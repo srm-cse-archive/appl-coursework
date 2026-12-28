@@ -1,8 +1,7 @@
 *.lnk
 *.zip
 *.pyc
-Python.pyproj
-.vs/Python/v17/.suo
-.vs/Python/v17/Browse.VC.db
-.vs/Python/v17/ipch/AutoPCH/4f6010d70dd75870/MAX.ipch
-.vs/Python/v17/ipch/AutoPCH/8b23367fa8bb6bee/C AND C++.ipch
+*.pyproj
+*.suo
+*.db
+*.ipch
